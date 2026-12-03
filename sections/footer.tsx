@@ -2,7 +2,7 @@ import React from "react";
 
 const Footer = () => {
   return (
-    <div className="flex flex-col gap-5 bg-[#08650B] px-9.5 md:px-10 lg:px-16 py-8.5 md:py-14">
+    <div id="contact" className="flex flex-col gap-5 bg-[#08650B] px-9.5 md:px-10 lg:px-16 py-8.5 md:py-14">
       <nav className="flex flex-col md:flex-row md:justify-between items-start gap-8.75 md:gap-10 max-w-6xl w-full mx-auto">
         <div className="flex flex-col gap-2">
           <p className="mb-5 font-semibold text-white text-[20px]">Company</p>

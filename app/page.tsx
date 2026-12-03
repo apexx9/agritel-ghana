@@ -4,9 +4,7 @@ import Hero from "@/sections/hero";
 import Sidebar from "@/components/sidebar";
 import Problem from "@/sections/problem";
 import ProblemDescription from "@/sections/problem-description";
-import Solution from "@/sections/solution";
-import Features from "@/sections/features";
-import CTA from "@/sections/cta";
+import Technology from "@/sections/technology";
 import Footer from "@/sections/footer";
 
 const Page = () => {
@@ -22,9 +20,7 @@ const Page = () => {
       <Sidebar isOpen={isOpen} onClose={closeSidebar} buttonRef={buttonRef} />
       <Problem />
       <ProblemDescription />
-      <Solution />
-      <Features />
-      <CTA />
+      <Technology />
       <Footer />
     </main>
   );

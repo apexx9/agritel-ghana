@@ -13,8 +13,8 @@ interface NavProps {
 const Nav: NavProps[] = [
   { id: 1, title: "Home", href: "/" },
   { id: 2, title: "About Us", href: "/about" },
-  { id: 3, title: "Our Solution", href: "/solution" },
-  { id: 4, title: "Contact", href: "/contact" },
+  { id: 3, title: "Our Solution", href: "/#technology" },
+  { id: 4, title: "Contact", href: "/#contact" },
 ];
 
 interface SidebarProps {
